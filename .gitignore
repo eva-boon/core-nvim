@@ -1,0 +1,5 @@
+# local ignores - eva-boon
+.env.*.local
+*.log
+*.tar.gz
+.env
